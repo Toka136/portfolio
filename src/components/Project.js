@@ -5,8 +5,8 @@ function Project()
 {
     const [project,setproject]=useState();
      const param=useParams();
-    const projects=[
-       
+     const projects=[
+ 
         {
             "id":"2",
             "name":"Weather-App",
@@ -27,6 +27,16 @@ function Project()
            "linklive":"https://healtcare-prescripto.netlify.app/",
           "linkgithub": "https://github.com/Toka136/Prescripto_HealtCare.git"
         },
+               {
+  "id": "1",
+  "name": "Task Management System",
+"about": "A full-stack task management system with a strong focus on frontend development using React and TypeScript. Built responsive and interactive UI with features like real-time search, filtering, and state management using RTK Query. Integrated with secure backend APIs and implemented authentication flows.",  "img": "/taskFlow.png",
+  "img2": "/taskflow_all.png",
+"tool": ["React", "TypeScript", "RTK Query", "Redux", "CSS", "Bootstrap", "Node.js", "Express", "MongoDB"],
+  "linklive": "https://tasksflow8.netlify.app/",
+  "linkfrontend": "https://github.com/Toka136/PlanIt-App-TS",
+  "linkbackend": "https://github.com/Toka136/PlanIt-App"
+},
         {
             "id":"4",
             "name":"OminFood",
@@ -47,6 +57,7 @@ function Project()
            "linklive":"https://movoramovies.netlify.app/",
            "linkgithub":"https://github.com/Toka136/Movora.git"
         },
+       
     ]
     useEffect(()=>
     {
@@ -64,8 +75,27 @@ function Project()
         <div className="project">
             <h1>{ project.name}</h1>
            <div className="filmicon">
-            <a href={ project.linklive }  target='blank'><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-            <a href={ project.linkgithub} target='blank' > <i class="fa-brands fa-github"></i></a>
+           <a href={project.linklive} target="blank" className="icon" data-title="Live Demo">
+  <i className="fa-solid fa-arrow-up-right-from-square"></i>
+</a>
+
+{project.linkgithub && (
+  <a href={project.linkgithub} target="blank" className="icon" data-title="GitHub Repo">
+    <i className="fa-brands fa-github"></i>
+  </a>
+)}
+
+{project.linkfrontend && (
+  <a href={project.linkfrontend} target="blank" className="icon" data-title="Frontend Code">
+    <i className="fa-brands fa-github"></i>
+  </a>
+)}
+
+{project.linkbackend && (
+  <a href={project.linkbackend} target="_blank" rel="noopener noreferrer" data-title="Backend Code" style={{ opacity: 0.6 }}>
+    <i className="fa-brands fa-github"></i>
+  </a>
+)}
             
            </div>
             <div>
@@ -79,9 +109,9 @@ function Project()
            <div>
              <h2> tools used</h2>
              <div className='tools'>
-                { project.tool.map((x)=>
+                { project.tool.map((x, index)=>
                 {
-                    return <span>{x}</span>
+                    return <span key={index}>{x}</span>
                 })}
              </div>
            </div>

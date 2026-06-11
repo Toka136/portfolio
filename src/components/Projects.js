@@ -38,17 +38,18 @@ const[dark]=useDarkmode();
         fun();
     },[])
  
-    const projects=[
-        {
-            "id":"1",
-            "name":"E-Commerce",
-            "about":"Developed a fully responsive e-commerce website using React. Implemented product listing, filtering, and a dynamic shopping cart with real-time updates.",
-            "img":"/e-commerce.png",
-            "img2":"/e-commerce_all.png",
-            "tool":["JSX" , "CSS" , "Bootstrap", "JavaScript" , "React"],
-            "linklive":"https://full-e-commerce.netlify.app/",
-            "linkgithub":"https://github.com/Toka136/e-commerce.git"
-        },
+     const projects=[
+        {  "id": "1",
+  "name": "Task Management System",
+"about": "A full-stack task management system with a strong focus on frontend development using React and TypeScript. Built responsive and interactive UI with features like real-time search, filtering, and state management using RTK Query. Integrated with secure backend APIs and implemented authentication flows.",
+  "img": "/taskFlow.png",
+  "img2": "/taskflow_all.png",
+"tool": ["React", "TypeScript", "RTK Query", "Redux", "CSS", "Bootstrap", "Node.js", "Express", "MongoDB"],
+  "linklive": "https://tasksflow8.netlify.app/",
+  "linkfrontend": "https://github.com/Toka136/PlanIt-App-TS",
+  "linkbackend": "https://github.com/Toka136/PlanIt-App"
+},
+ 
         {
             "id":"2",
             "name":"Weather-App",
@@ -69,6 +70,8 @@ const[dark]=useDarkmode();
            "linklive":"https://healtcare-prescripto.netlify.app/",
           "linkgithub": "https://github.com/Toka136/Prescripto_HealtCare.git"
         },
+               
+
         {
             "id":"4",
             "name":"OminFood",
@@ -89,6 +92,7 @@ const[dark]=useDarkmode();
            "linklive":"https://movoramovies.netlify.app/",
            "linkgithub":"https://github.com/Toka136/Movora.git"
         },
+       
     ]
     const navigate=useNavigate();
     function getproject(x)
@@ -118,39 +122,37 @@ const[dark]=useDarkmode();
                 </h1>
                 <p className={dark?"desc light_text":"desc"}>Designing and Developing Robust and Stylish Web Applications for a Decade and Counting</p> 
          </div>  
-         <div className="divv " >
-                 <Swiper
-        effect={'coverflow'}
-        grabCursor={true}
-        centeredSlides={true}
-        slidesPerView={'auto'}
-        coverflowEffect={{
-          rotate: 0,
-          stretch: 0,
-          depth: 350,
-          modifier: 1,
-          loop:true,
-          slideShadows: true,
-         
-        }}
-         initialSlide={2}
-        // initialSlide:3
-        pagination={true}
-        modules={[EffectCoverflow, Pagination]}
-        className="mySwiper"
-      >
-         {projects?projects.map((f,index)=>
-        {
-          return <SwiperSlide key={index}>
-      <div className="proj" onClick={(()=>getproject(f))}>
-        <img className ="proj_img"src={f.img} alt=""/>
-        <h3 className="proj_name">{f.name}</h3>
-      </div>
-    </SwiperSlide>
-        }):null} 
-        
-    </Swiper>
-         </div>
+         <div className="swiper-container-wrapper">
+  <Swiper
+  effect={'coverflow'}
+  grabCursor={true}
+  centeredSlides={true}
+  slidesPerView={'auto'}
+  coverflowEffect={{
+    rotate: 15,
+    stretch: 10,
+    depth: 150,
+    modifier: 1.5,
+    slideShadows: false,
+  }}
+  loop={true}
+  initialSlide={Math.floor(projects?.length / 2) || 3}  
+  pagination={{ clickable: true }}
+  modules={[EffectCoverflow, Pagination]}
+  className="mySwiper"
+>
+    {projects ? projects.map((f) => (
+      <SwiperSlide key={f.id}>
+        <div className="proj" onClick={() => getproject(f)}>
+          <img className="proj_img" src={f.img} alt={f.name} />
+          <div className="proj_info">
+            <h3 className="proj_name">{f.name}</h3>
+          </div>
+        </div>
+      </SwiperSlide>
+    )) : null}
+  </Swiper>
+</div>
         </div> 
         
     )
