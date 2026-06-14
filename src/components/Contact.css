@@ -150,6 +150,10 @@
 .contact_page{
     min-height: 100dvh;
 }
+.light_buttons a{
+    background-color: #6e06f2 !important;
+    color: white !important;
+}
 
 @media(max-width:840px)
 {
