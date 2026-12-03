@@ -38,17 +38,7 @@ const[dark]=useDarkmode();
         fun();
     },[])
  
-     const projects=[
-        {  "id": "1",
-  "name": "Task Management System",
-"about": "A full-stack task management system with a strong focus on frontend development using React and TypeScript. Built responsive and interactive UI with features like real-time search, filtering, and state management using RTK Query. Integrated with secure backend APIs and implemented authentication flows.",
-  "img": "/taskFlow.png",
-  "img2": "/taskflow_all.png",
-"tool": ["React", "TypeScript", "RTK Query", "Redux", "CSS", "Bootstrap", "Node.js", "Express", "MongoDB"],
-  "linklive": "https://tasksflow8.netlify.app/",
-  "linkfrontend": "https://github.com/Toka136/PlanIt-App-TS",
-  "linkbackend": "https://github.com/Toka136/PlanIt-App"
-},
+    const projects=[
  
         {
             "id":"2",
@@ -70,28 +60,36 @@ const[dark]=useDarkmode();
            "linklive":"https://healtcare-prescripto.netlify.app/",
           "linkgithub": "https://github.com/Toka136/Prescripto_HealtCare.git"
         },
-               
-
-        {
-            "id":"4",
-            "name":"OminFood",
-            "about":"Website for a food delivery service built with modern design principles.",
-            "img":"/omnifood.png",
-            "img2":"/omnifood_all.png",
-           "tool":["HTML" , "CSS" , "Bootstrap", "JavaScript"],
-           "linklive":"https://toka136.github.io/omnifood/",
-           "linkgithub":"https://github.com/Toka136/omnifood.git"
-        },
-        {
-            "id":"5",
-            "name":"Movora",
-            "about":"A modern film discovery and streaming interface that allows users to explore, search, and manage movies and TV shows (rate films ). Search functionality with real-time results , Browse trending, popular, and top-rated films,Responsive UI , User authentication and watchlist support",
-            "img":" /movora.png",
-            "img2":"/all_movora.png",
-           "tool":["JSX" , "CSS" , "Bootstrap", "JavaScript" , "React","Redux"] ,
-           "linklive":"https://movoramovies.netlify.app/",
-           "linkgithub":"https://github.com/Toka136/Movora.git"
-        },
+               {
+  "id": "1",
+  "name": "Task Management System",
+"about": "A full-stack task management system with a strong focus on frontend development using React and TypeScript. Built responsive and interactive UI with features like real-time search, filtering, and state management using RTK Query. Integrated with secure backend APIs and implemented authentication flows.",  "img": "/taskFlow.png",
+  "img2": "/taskflow_all.png",
+"tool": ["React", "TypeScript", "RTK Query", "Redux", "CSS", "Bootstrap", "Node.js", "Express", "MongoDB"],
+  "linklive": "https://plan-it-app-ts.vercel.app/",
+  "linkfrontend": "https://github.com/Toka136/PlanIt-App-TS",
+  "linkbackend": "https://github.com/Toka136/PlanIt-App"
+},
+       {
+  "id": "4",
+  "name": "BookStore",
+  "about": "A full-stack e-commerce application for browsing books and managing online orders. Built with Node.js, Express.js, TypeScript, PostgreSQL, Prisma ORM, and Next.js. Features 55 REST API endpoints across 15 modules, including authentication, user management, books, orders, payments, and admin management. Implements JWT authentication, email verification, password recovery, and role-based authorization.",
+  "img": "/bookstore.png",
+  "img2": "/all_bookstore.png",
+  "tool": ["Next.js", "React", "TypeScript", "Node.js", "Express.js", "PostgreSQL", "Prisma", "Redis"],
+  "linklive": "https://e-commerce-fullstack-8tow.vercel.app/",
+  "linkgithub": ""
+},
+{
+  "id": "5",
+  "name": "Enayty",
+  "about": "A production healthcare web application built with Next.js, React, and TypeScript. Led the frontend development, translating application requirements into responsive user interfaces and implementing frontend functionality across the application.",
+  "img": "/enayty.png",
+  "img2": "/all_enayty.png",
+  "tool": ["Next.js", "React", "TypeScript", "Tailwind CSS", "REST API"],
+  "linklive": "https://enaity.net/",
+  "linkgithub": ""
+}
        
     ]
     const navigate=useNavigate();

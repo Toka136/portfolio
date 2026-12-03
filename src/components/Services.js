@@ -21,33 +21,39 @@ function Services(){
         }
         fun();
     },[])
-    const services=[
-        {
-            "num":"01",
-            "title":"Responsive Web Design",
-            "desc":"I build responsive and dynamic web applications using React, ensuring smooth user experience across all devices. From landing pages to complex SPAs, I focus on clean, maintainable code and modern UI design."
-        },
-        {
-            "num":"02",
-            "title":"Component-Based UI Design",
-            "desc":"I create reusable and efficient React components with well-structured logic and styling. I follow best practices in component architecture, state management, and props handling to deliver modular and scalable UIs."
-        },
-        {
-            "num":"03",
-            "title":"API Integration & Data Handling",
-            "desc":"I integrate RESTful APIs and third-party services into React apps, handling data fetching, state updates, and error management effectively. I use tools like Axios, Fetch API, and React Query to streamline data operations."
-        },
-        {
-            "num":"04",
-            "title":"Performance Optimization & Debugging",
-            "desc":"I optimize React applications for speed and performance, applying techniques like code splitting, lazy loading, memoization, and more. I also debug and fix issues to enhance reliability and user experience."
-        },
-        {
-            "num":"05",
-            "title":"Custom Web Development",
-            "desc":"Developing custom web applications using modern technologies like HTML, CSS, JavaScript, Bootstrap, and React to meet specific client needs."
-        },
-    ]
+const services = [
+    {
+        num: "01",
+        title: "Frontend Development",
+        desc: "Building responsive and interactive web applications using React and Next.js. I create modern user interfaces with reusable components, efficient state management, and a focus on performance and user experience."
+    },
+    {
+        num: "02",
+        title: "Backend Development & REST APIs",
+        desc: "Developing backend applications and RESTful APIs using Node.js, Express.js, and TypeScript. I build structured server-side logic, handle requests and responses, and implement scalable API architectures."
+    },
+    {
+        num: "03",
+        title: "Database Design & Management",
+        desc: "Designing and managing relational and NoSQL databases using PostgreSQL, MongoDB, and Prisma ORM. I work on database schemas, relationships, queries, and efficient data management."
+    },
+    {
+        num: "04",
+        title: "Authentication & Security",
+        desc: "Implementing secure authentication and authorization systems using JWT, refresh tokens, bcrypt, email verification, password recovery, and role-based access control."
+    },
+    {
+        num: "05",
+        title: "Full-Stack Web Development",
+        desc: "Building complete web applications from frontend to backend, integrating React and Next.js interfaces with Node.js APIs and databases. I focus on clean code, maintainable architecture, and seamless communication between application layers."
+    },
+    {
+        num: "06",
+        title: "Deployment & Development Tools",
+        desc: "Containerizing applications using Docker and preparing web applications for deployment. I work with Git, GitHub, Postman, and Nginx as part of the development and deployment workflow."
+    }
+];
+
     return(
         <div className={dark?"servs dark_mode":"servs"} ref={reff}>
             <h1 className={dark?"light best":"best"}>

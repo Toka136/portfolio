@@ -45,7 +45,7 @@ function Header()
                 </div>
                 {!screen&&<div className="tabs" >
                     <NavLink className={({ isActive }) => isActive ? ' active1' : ''} to={'/'} >home </NavLink>
-                    <NavLink  className={({ isActive }) => isActive ? ' active1' : ''} to={"/projects"}>project </NavLink>
+                    <NavLink  className={({ isActive }) => isActive ? ' active1' : ''} to={"/projects"}>projects </NavLink>
                     {/* <a className={({ isActive }) => isActive ? ' active1' : ''} href="#">experiences </a> */}
                      <nav>
       <Link to="/#experience">experiences</Link>
@@ -76,7 +76,7 @@ function Header()
                 
             {icon&&<div className="tabs resize"  ref={reff}>
                     <NavLink onClick={(()=>seticon(!icon))}   className="active1" to={'/'}>home </NavLink>
-                    <NavLink onClick={(()=>seticon(!icon))} to={"/projects"}>project </NavLink>
+                    <NavLink onClick={(()=>seticon(!icon))} to={"/projects"}>projects </NavLink>
                      <nav>
                      <Link  onClick={(()=>seticon(!icon))} to="/#experience">experiences</Link>
     </nav>

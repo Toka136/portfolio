@@ -47,10 +47,7 @@ function Contact()
                     <a rel="noreferrer" target="_blank" href="https://github.com/Toka136"><i class="fa-brands fa-github"></i></a>
                     <a rel="noreferrer" target="_blank" href="https://www.linkedin.com/in/toka-karam"><i class="fa-brands fa-linkedin"></i></a>
                 </div>
-               <div className={dark?"light_buttons buttons":"buttons"} >
-                    <NavLink to={'/contact'}> get in touch</NavLink>
-                    <NavLink to={'/projects'}>browse projects</NavLink>
-                </div>
+               
                 </div>
          </div>
         </div>
