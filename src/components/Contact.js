@@ -1,4 +1,3 @@
-import { NavLink } from "react-router-dom";
 import './Contact.css'
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
